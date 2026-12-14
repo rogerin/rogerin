@@ -83,7 +83,7 @@ Para saber se a mudança valeu a pena, eu compararia o **tempo médio por pedido
 <a href="https://github.com/rogerin?tab=repositories">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/linguagens-mobile.svg">
-    <img src="./assets/linguagens.svg" width="100%" alt="89 repositórios públicos próprios, 109 estrelas e 50 forks recebidos. JavaScript (33), HTML (15), Python (14), TypeScript (6), Demais repositórios (21)">
+    <img src="./assets/linguagens.svg" width="100%" alt="89 repositórios públicos próprios, 109 estrelas e 50 forks recebidos. JavaScript (34), HTML (15), Python (14), TypeScript (6), Demais repositórios (20)">
   </picture>
 </a>
 

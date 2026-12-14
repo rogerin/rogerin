@@ -1,0 +1,43 @@
+name: Atualizar gráficos do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 11 * * 0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphs
+
+jobs:
+  update:
+    if: github.repository == 'rogerin/rogerin' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node --test
+      - name: Consultar os totais e renderizar os gráficos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/update.mjs
+      - name: Publicar apenas se houver mudanças
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- readme.md assets/atividade.svg assets/atividade.stl assets/linguagens.svg assets/linguagens-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "docs: atualizar métricas públicas do perfil"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:master

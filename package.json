@@ -1,0 +1,12 @@
+{
+  "name": "rogerin-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "update": "node scripts/update.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

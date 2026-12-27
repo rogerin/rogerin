@@ -14,19 +14,19 @@ Em 2014, [fiz um Arduino responder a uma requisição AJAX](https://github.com/r
 
 <!-- activity:start -->
 
-[![7.573 contribuições de 21/12/2025 a 19/12/2026. Abrir o modelo interativo em 3D.](./assets/atividade.svg)](https://github.com/rogerin/rogerin/blob/master/assets/atividade.stl)
+[![8.171 contribuições de 28/12/2025 a 26/12/2026. Abrir o modelo interativo em 3D.](./assets/atividade.svg)](https://github.com/rogerin/rogerin/blob/master/assets/atividade.stl)
 
-**7.573 contribuições de 21/12/2025 a 19/12/2026.** [Gire e amplie o gráfico em 3D](https://github.com/rogerin/rogerin/blob/master/assets/atividade.stl) para explorar a atividade de cada dia.
+**8.171 contribuições de 28/12/2025 a 26/12/2026.** [Gire e amplie o gráfico em 3D](https://github.com/rogerin/rogerin/blob/master/assets/atividade.stl) para explorar a atividade de cada dia.
 
 <details>
 <summary><strong>Ver os números por período e como foram calculados</strong></summary>
 
 | Período de 13 semanas | Contribuições |
 | --- | ---: |
-| 21/12/2025 a 21/03/2026 | 533 |
-| 22/03/2026 a 20/06/2026 | 661 |
-| 21/06/2026 a 19/09/2026 | 1.442 |
-| 20/09/2026 a 19/12/2026 | 4.937 |
+| 28/12/2025 a 28/03/2026 | 521 |
+| 29/03/2026 a 27/06/2026 | 713 |
+| 28/06/2026 a 26/09/2026 | 1.374 |
+| 27/09/2026 a 26/12/2026 | 5.563 |
 
 Cada coluna representa um dia do [calendário do GitHub](https://github.com/rogerin?tab=overview) nas últimas 52 semanas completas, de domingo a sábado. A altura segue uma escala logarítmica para manter visíveis os dias de menor atividade. A contagem pode incluir automações e contribuições privadas anonimizadas.
 
@@ -83,7 +83,7 @@ Para saber se a mudança valeu a pena, eu compararia o **tempo médio por pedido
 <a href="https://github.com/rogerin?tab=repositories">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/linguagens-mobile.svg">
-    <img src="./assets/linguagens.svg" width="100%" alt="89 repositórios públicos próprios, 108 estrelas e 50 forks recebidos. JavaScript (34), HTML (15), Python (14), TypeScript (6), Demais repositórios (20)">
+    <img src="./assets/linguagens.svg" width="100%" alt="89 repositórios públicos próprios, 107 estrelas e 50 forks recebidos. JavaScript (34), HTML (15), Python (14), TypeScript (6), Demais repositórios (20)">
   </picture>
 </a>
 
